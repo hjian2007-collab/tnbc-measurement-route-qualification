@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this archive, cite the associated manuscript and specify the code version and commit or version-specific DOI."
 title: "TNBC Measurement Route Qualification code and audit archive"
 version: "1.1.0"
+date-released: 2026-12-15
 authors:
   - family-names: Huang
     given-names: Jian

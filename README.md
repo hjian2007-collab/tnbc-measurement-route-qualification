@@ -4,20 +4,20 @@ Companion code and audit records for *Measurement route qualification resolves b
 
 ## Which files to use
 
-Use the [v1.1 directory](v1.1/) for the current analyses. This is a source snapshot, pending formal release. It contains 143 of the 144 files of the locked `MRQ_CodeArchive_v1.1.zip` without changes, including the original build-time README. The supplementary table workbook `data/Supplementary_Data_GPB_6.xlsx` is omitted here. This checkout is not the complete author ZIP. Its manuscript version numbers and local preparation status describe the time of assembly. The matching submission files are the GPB manuscript based on version 5 (version 6 for code citation changes), Supplementary Information 6 and Supplementary Data 6. The root directories outside `v1.1/` are retained for historical v1.0 provenance. Do not run the v1.0 headline self-test to check v1.1.
+Use the **[v1.1 directory](v1.1/)** for the current analyses or the public ZIP on the [v1.1 release page](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/releases/tag/v1.1). Both contain the same 143 files. The article's supplementary workbook is provided in Supplementary Data 6. Historical directories outside `v1.1/` are retained for v1.0 provenance. The v1.0 headline self-test does not represent MRQ-F3-2.
 
 The **MRQ-F3-2** reconstruction supersedes the historical raw-cell benchmark for Figure 3, Figures S9–S10 and Tables S13–S16. It recovered 587/600 pure routes without opposite-route calls and left 281/300 mixed simulations unresolved. With 20% lineage-label error, 21/150 pure abundance simulations were assigned to state. The locked design and tie handling are documented in [the raw-cell README](v1.1/raw_cell/README.md) and [design file](v1.1/raw_cell/design.json).
 
 ## File verification
 
-The SHA-256 of the original author-supplied ZIP is `7d9229a3ad5b5144c8cae5e0fdcb298a1dff05de5eeb734761103e427c251b28`. A GitHub-generated snapshot of the whole repository has different packaging. Check a checkout or extracted snapshot from the repository root with:
+The SHA-256 of `MRQ_CodeArchive_v1.1_Public_1.zip` is `fc4e17a9ea20269c619f6df311796f680075f89159924056dc911a49903b6667`. This checksum applies only to the named asset. The automatic GitHub and Zenodo repository snapshots use different containers. In a snapshot, enter `v1.1/` before running either integrity check. In the extracted public ZIP, run them directly from the archive root.
 
 ```sh
-cd v1.1
-sha256sum -c PUBLIC_SHA256SUMS
+python verify_archive.py
+sha256sum -c SHA256SUMS
 ```
 
-[PUBLIC_SHA256SUMS](v1.1/PUBLIC_SHA256SUMS) covers the 143 included archive files, including the original manifest. For the complete author ZIP, use `python verify_archive.py` in the extraction directory. That script checks [SHA256SUMS](v1.1/SHA256SUMS) and will report the omitted workbook if run on this checkout. Neither check reruns any analysis.
+Each command checks the 142 files listed in [SHA256SUMS](v1.1/SHA256SUMS) without executing any analysis. The manifest itself has SHA-256 `076b0ff545651310916e4efde7c36546af265107b57adc3ef07e0be2239d55c6`.
 
 ## Reproducibility and data
 
@@ -28,4 +28,4 @@ sha256sum -c PUBLIC_SHA256SUMS
 
 ## Versions and citation
 
-Use [CITATION.cff](CITATION.cff) and identify the exact code version or commit used. The [v1.0 tag](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/tree/v1.0) and [v1.0 Zenodo record](https://doi.org/10.5281/zenodo.23939311) document the prior analysis. The [concept DOI](https://doi.org/10.5281/zenodo.23939310) represents the version series. Neither identifier specifies MRQ-F3-2. See [GitHub Releases](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/releases) for published releases.
+Cite [v1.1](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/releases/tag/v1.1) using [CITATION.cff](CITATION.cff). The [v1.0 tag](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/tree/v1.0) and [v1.0 Zenodo record](https://doi.org/10.5281/zenodo.23939311) document the prior analysis. The [concept DOI](https://doi.org/10.5281/zenodo.23939310) represents the version series. Neither identifier specifies MRQ-F3-2. See [GitHub Releases](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/releases) for published releases.
