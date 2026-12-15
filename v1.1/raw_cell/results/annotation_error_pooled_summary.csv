@@ -1,0 +1,11 @@
+test,truth,level,n,correct_rate,unresolved_rate,opposite_error_rate,n_correct,n_unresolved,n_opposite
+annotation_error,abundance,0.0,150,0.9333333333333333,0.06666666666666667,0.0,140,10,0
+annotation_error,abundance,0.02,150,0.84,0.16,0.0,126,24,0
+annotation_error,abundance,0.05,150,0.74,0.26,0.0,111,39,0
+annotation_error,abundance,0.1,150,0.18666666666666668,0.8133333333333334,0.0,28,122,0
+annotation_error,abundance,0.2,150,0.006666666666666667,0.8533333333333334,0.14,1,128,21
+annotation_error,state,0.0,150,1.0,0.0,0.0,150,0,0
+annotation_error,state,0.02,150,1.0,0.0,0.0,150,0,0
+annotation_error,state,0.05,150,1.0,0.0,0.0,150,0,0
+annotation_error,state,0.1,150,1.0,0.0,0.0,150,0,0
+annotation_error,state,0.2,150,1.0,0.0,0.0,150,0,0

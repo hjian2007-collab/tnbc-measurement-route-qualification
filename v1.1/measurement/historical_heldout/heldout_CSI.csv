@@ -1,0 +1,24 @@
+signature,coverage_pass,CSI,source_class,dominant_source,dominant_share
+TIS18,True,0.24186866227565648,shared/off-target,Tcell,0.24186866227565648
+Chemokine12,True,0.5262119069751734,intermediate intended-source preference,Myeloid,0.27236455513330265
+GeparSixto12,True,0.6662825241254597,intermediate intended-source preference,Tcell,0.30383805805157627
+IFNG4,True,0.272779390657322,shared/off-target,Tcell,0.272779390657322
+CYT2,True,0.38725670848126525,shared/off-target,Tcell,0.38725670848126525
+GeparNuevo_APM_IFN7,True,0.5200265520480083,intermediate intended-source preference,Myeloid,0.20021618645128822
+Blenman_ImmuneRich_pCR5,True,0.6487434507928053,intermediate intended-source preference,Tcell,0.44024284559519317
+TLS_ST30,True,0.3338510515012606,shared/off-target,Bcell,0.3338510515012606
+Bassez_CD8_Expansion5,True,0.3375674217697179,shared/off-target,Tcell,0.3375674217697179
+Bassez_CD4_Th1_Tfh3,True,0.28156579546239,shared/off-target,Tcell,0.28156579546239
+Bassez_PreEffectorMemory2,True,0.340288363968908,shared/off-target,Tcell,0.340288363968908
+Bassez_InhibitoryMac2,True,0.35810876753498616,shared/off-target,Myeloid,0.35810876753498616
+Zhang_SPP1_TREM2_NR4,True,0.32699066106758734,shared/off-target,Myeloid,0.32699066106758734
+Zhang_CXCL9_MMP9_R3,True,0.34115742231056584,shared/off-target,Myeloid,0.34115742231056584
+Zhang_FCN1_Monocyte3,True,0.3813902208706075,shared/off-target,Myeloid,0.3813902208706075
+Zhang_SuppressiveMyeloid3,True,0.288815447438182,shared/off-target,Myeloid,0.288815447438182
+Hammerl_Inflamed10,True,0.6741035814103883,intermediate intended-source preference,Tcell,0.25798636245429546
+Hammerl_Excluded8,True,0.5777810177493402,intermediate intended-source preference,Fibroblast,0.5777810177493402
+Croizer_ECMmyCAF2,True,0.5023780836509336,intermediate intended-source preference,Fibroblast,0.5023780836509336
+Croizer_TGFbmyCAF2,True,0.35236192631663477,shared/off-target,Fibroblast,0.35236192631663477
+Croizer_Detox_iCAF2,True,0.49561045117549923,shared/off-target,Fibroblast,0.49561045117549923
+Tumor_MHCII_Operational4,True,0.13545020205129743,shared/off-target,Myeloid,0.24679279411355193
+cDC1_Breast_Operational2,False,,,,

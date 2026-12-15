@@ -1,11 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this archive, please cite the associated manuscript and the versioned archive DOI."
+message: "If you use this archive, cite the associated manuscript and specify the code version and commit or version-specific DOI."
 title: "TNBC Measurement Route Qualification code and audit archive"
-version: "1.0.0"
-date-released: 2026-11-04
+version: "1.1.0"
 authors:
   - family-names: Huang
     given-names: Jian
 license: MIT
 repository-code: "https://github.com/hjian2007-collab/tnbc-measurement-route-qualification"
-doi: "10.5281/zenodo.23939311"

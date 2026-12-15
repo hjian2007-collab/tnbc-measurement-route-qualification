@@ -1,0 +1,11 @@
+{
+  "primary_pseudobulks": 72000,
+  "cohort_fits": 1800,
+  "independent_primary_decisions": 900,
+  "max_score_abs_error": 2.7533531010703882e-14,
+  "max_adi_ssi_delta_abs_error": 1.9373391779708982e-14,
+  "source_correlations_rechecked": 300,
+  "main_replicates.csv": 1275,
+  "resplit_replicates.csv": 9000,
+  "stress_replicates.csv": 4380
+}

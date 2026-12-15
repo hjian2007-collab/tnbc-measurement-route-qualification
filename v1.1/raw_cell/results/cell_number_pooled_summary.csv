@@ -1,0 +1,9 @@
+test,truth,level,n,correct_rate,unresolved_rate,opposite_error_rate,n_correct,n_unresolved,n_opposite
+cell_number,abundance,150.0,60,0.65,0.3333333333333333,0.016666666666666666,39,20,1
+cell_number,abundance,300.0,60,0.7,0.3,0.0,42,18,0
+cell_number,abundance,600.0,60,0.7666666666666667,0.23333333333333334,0.0,46,14,0
+cell_number,abundance,1200.0,60,0.95,0.05,0.0,57,3,0
+cell_number,state,150.0,60,1.0,0.0,0.0,60,0,0
+cell_number,state,300.0,60,1.0,0.0,0.0,60,0,0
+cell_number,state,600.0,60,1.0,0.0,0.0,60,0,0
+cell_number,state,1200.0,60,1.0,0.0,0.0,60,0,0

@@ -1,0 +1,41 @@
+                   count           max
+dataset type                          
+ispy2   composite      5  6.171008e-06
+        proxy         18  1.308226e-05
+        signature     23  8.881784e-16
+neotrip composite      5  1.776357e-15
+        proxy         18  2.220446e-15
+        signature     23  3.552714e-15
+numeric tests 43 passed 43
+Empty DataFrame
+Columns: [dataset, metric, reference_column, n, max_abs_diff, pass_tolerance]
+Index: []
+models 230 converged 230
+Empty DataFrame
+Columns: [dataset, scope, workflow, model, Signature, warnings]
+Index: []
+dataset    scope workflow       model family   N  tested  q05  q10
+neotrip  primary    naive     generic  all23 241      23   12   17
+neotrip  primary    naive     generic   MRQ8 241       8    8    8
+neotrip  primary    naive interaction  all23 241      23    0    0
+neotrip  primary    naive interaction   MRQ8 241       8    0    0
+neotrip  primary adjusted     generic  all23 241      23    1    4
+neotrip  primary adjusted     generic   MRQ8 241       8    0    1
+neotrip  primary adjusted interaction  all23 241      23    0    0
+neotrip  primary adjusted interaction   MRQ8 241       8    0    0
+  ispy2  primary    naive     generic  all23 114      23    0    9
+  ispy2  primary    naive     generic   MRQ8 114       8    4    5
+  ispy2  primary    naive interaction  all23 114      23    0    0
+  ispy2  primary    naive interaction   MRQ8 114       8    1    1
+  ispy2  primary adjusted     generic  all23 114      23    0    0
+  ispy2  primary adjusted     generic   MRQ8 114       8    0    3
+  ispy2  primary adjusted interaction  all23 114      23    0    1
+  ispy2  primary adjusted interaction   MRQ8 114       8    1    1
+  ispy2 GPL20078 adjusted     generic  all23  85      23    0    0
+  ispy2 GPL20078 adjusted     generic   MRQ8  85       8    0    0
+  ispy2 GPL20078 adjusted interaction  all23  85      23    0    0
+  ispy2 GPL20078 adjusted interaction   MRQ8  85       8    0    1
+   scope workflow       OR        p       q8
+ primary    naive 0.166064 0.004773 0.038185
+ primary adjusted 0.154683 0.003860 0.030883
+GPL20078 adjusted 0.170283 0.010836 0.086689

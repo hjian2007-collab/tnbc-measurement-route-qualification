@@ -1,0 +1,9 @@
+test,truth,level,n,correct_rate,unresolved_rate,opposite_error_rate,n_correct,n_unresolved,n_opposite
+donor_number,abundance,6.0,150,0.9266666666666666,0.07333333333333333,0.0,139,11,0
+donor_number,abundance,8.0,150,0.92,0.08,0.0,138,12,0
+donor_number,abundance,12.0,150,0.9333333333333333,0.06666666666666667,0.0,140,10,0
+donor_number,abundance,16.0,150,0.9466666666666667,0.05333333333333334,0.0,142,8,0
+donor_number,state,6.0,150,1.0,0.0,0.0,150,0,0
+donor_number,state,8.0,150,1.0,0.0,0.0,150,0,0
+donor_number,state,12.0,150,1.0,0.0,0.0,150,0,0
+donor_number,state,16.0,150,1.0,0.0,0.0,150,0,0

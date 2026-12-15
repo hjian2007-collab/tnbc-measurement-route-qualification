@@ -1,0 +1,285 @@
+[
+  {
+    "id": 1,
+    "signature": "TIS18",
+    "genes": [
+      "CCL5",
+      "CD27",
+      "CD274",
+      "CD276",
+      "CD8A",
+      "CMKLR1",
+      "CXCL9",
+      "CXCR6",
+      "HLA-DQA1",
+      "HLA-DRB1",
+      "HLA-E",
+      "IDO1",
+      "LAG3",
+      "NKG7",
+      "PDCD1LG2",
+      "PSMB10",
+      "STAT1",
+      "TIGIT"
+    ]
+  },
+  {
+    "id": 2,
+    "signature": "Chemokine12",
+    "genes": [
+      "CCL2",
+      "CCL3",
+      "CCL4",
+      "CCL5",
+      "CCL8",
+      "CCL18",
+      "CCL19",
+      "CCL21",
+      "CXCL9",
+      "CXCL10",
+      "CXCL11",
+      "CXCL13"
+    ]
+  },
+  {
+    "id": 3,
+    "signature": "GeparSixto12",
+    "genes": [
+      "CXCL9",
+      "CCL5",
+      "CD8A",
+      "CD80",
+      "CXCL13",
+      "IGKC",
+      "CR2",
+      "IDO1",
+      "PDCD1",
+      "CD274",
+      "CTLA4",
+      "FOXP3"
+    ]
+  },
+  {
+    "id": 4,
+    "signature": "IFNG4",
+    "genes": [
+      "IFNG",
+      "CD274",
+      "LAG3",
+      "CXCL9"
+    ]
+  },
+  {
+    "id": 5,
+    "signature": "CYT2",
+    "genes": [
+      "GZMA",
+      "PRF1"
+    ]
+  },
+  {
+    "id": 6,
+    "signature": "GeparNuevo_APM_IFN7",
+    "genes": [
+      "HLA-A",
+      "HLA-B",
+      "TAP1",
+      "GBP1",
+      "CXCL10",
+      "STAT1",
+      "CD38"
+    ]
+  },
+  {
+    "id": 7,
+    "signature": "Blenman_ImmuneRich_pCR5",
+    "genes": [
+      "IFNG",
+      "IL2",
+      "IL21",
+      "CD79A",
+      "GZMB"
+    ]
+  },
+  {
+    "id": 8,
+    "signature": "TLS_ST30",
+    "genes": [
+      "CD79A",
+      "CD79B",
+      "TNFRSF13C",
+      "BLK",
+      "CD22",
+      "CD37",
+      "MS4A1",
+      "NIBAN3",
+      "CD19",
+      "IKZF3",
+      "LINC00926",
+      "CXCR5",
+      "LTB",
+      "SELL",
+      "CCL19",
+      "POU2AF1",
+      "CXCL13",
+      "FCRLA",
+      "VPREB3",
+      "FCMR",
+      "AL928768.3",
+      "RASGRP2",
+      "TCF7",
+      "RIPOR2",
+      "RAC2",
+      "IL16",
+      "CCR7",
+      "CD52",
+      "TCL1A",
+      "ATP2A3"
+    ]
+  },
+  {
+    "id": 9,
+    "signature": "Bassez_CD8_Expansion5",
+    "genes": [
+      "PRF1",
+      "GZMB",
+      "CXCL13",
+      "HAVCR2",
+      "LAG3"
+    ]
+  },
+  {
+    "id": 10,
+    "signature": "Bassez_CD4_Th1_Tfh3",
+    "genes": [
+      "IFNG",
+      "BCL6",
+      "CXCR5"
+    ]
+  },
+  {
+    "id": 11,
+    "signature": "Bassez_PreEffectorMemory2",
+    "genes": [
+      "TCF7",
+      "GZMK"
+    ]
+  },
+  {
+    "id": 12,
+    "signature": "Bassez_InhibitoryMac2",
+    "genes": [
+      "CX3CR1",
+      "C3"
+    ]
+  },
+  {
+    "id": 13,
+    "signature": "Zhang_SPP1_TREM2_NR4",
+    "genes": [
+      "SPP1",
+      "TREM2",
+      "FN1",
+      "C3"
+    ]
+  },
+  {
+    "id": 14,
+    "signature": "Zhang_CXCL9_MMP9_R3",
+    "genes": [
+      "CXCL9",
+      "MMP9",
+      "PLA2G2D"
+    ]
+  },
+  {
+    "id": 15,
+    "signature": "Zhang_FCN1_Monocyte3",
+    "genes": [
+      "FCN1",
+      "S100A8",
+      "S100A9"
+    ]
+  },
+  {
+    "id": 16,
+    "signature": "Zhang_SuppressiveMyeloid3",
+    "genes": [
+      "CD163",
+      "VCAN",
+      "THBS1"
+    ]
+  },
+  {
+    "id": 17,
+    "signature": "Hammerl_Inflamed10",
+    "genes": [
+      "WARS",
+      "CXCL13",
+      "CCL5",
+      "GZMB",
+      "TRBC1",
+      "CORO1A",
+      "CCL18",
+      "IL2RG",
+      "NKG7",
+      "IGHG1"
+    ]
+  },
+  {
+    "id": 18,
+    "signature": "Hammerl_Excluded8",
+    "genes": [
+      "THBS2",
+      "ASPN",
+      "COL10A1",
+      "COL5A1",
+      "GREM1",
+      "SPON1",
+      "FAP",
+      "SPOCK1"
+    ]
+  },
+  {
+    "id": 19,
+    "signature": "Croizer_ECMmyCAF2",
+    "genes": [
+      "SDC1",
+      "LRRC15"
+    ]
+  },
+  {
+    "id": 20,
+    "signature": "Croizer_TGFbmyCAF2",
+    "genes": [
+      "ANTXR1",
+      "LAMP5"
+    ]
+  },
+  {
+    "id": 21,
+    "signature": "Croizer_Detox_iCAF2",
+    "genes": [
+      "GPC3",
+      "DPP4"
+    ]
+  },
+  {
+    "id": 22,
+    "signature": "Tumor_MHCII_Operational4",
+    "genes": [
+      "CIITA",
+      "HLA-DRA",
+      "HLA-DRB1",
+      "CD74"
+    ]
+  },
+  {
+    "id": 23,
+    "signature": "cDC1_Breast_Operational2",
+    "genes": [
+      "XCR1",
+      "BATF3"
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+signature,abundance_weight,n,Abundance_call,State_call,Unresolved_call
+Bassez_CD8_Expansion5,0.0,25,0,25,0
+Bassez_CD8_Expansion5,0.25,25,0,23,2
+Bassez_CD8_Expansion5,0.5,25,0,0,25
+Bassez_CD8_Expansion5,0.75,25,22,0,3
+Bassez_CD8_Expansion5,1.0,25,25,0,0
+Zhang_CXCL9_MMP9_R3,0.0,25,0,25,0
+Zhang_CXCL9_MMP9_R3,0.25,25,0,25,0
+Zhang_CXCL9_MMP9_R3,0.5,25,0,0,25
+Zhang_CXCL9_MMP9_R3,0.75,25,1,0,24
+Zhang_CXCL9_MMP9_R3,1.0,25,21,0,4
+Croizer_ECMmyCAF2,0.0,25,0,25,0
+Croizer_ECMmyCAF2,0.25,25,0,15,10
+Croizer_ECMmyCAF2,0.5,25,0,0,25
+Croizer_ECMmyCAF2,0.75,25,5,0,20
+Croizer_ECMmyCAF2,1.0,25,25,0,0

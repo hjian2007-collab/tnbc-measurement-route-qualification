@@ -1,0 +1,69 @@
+{
+  "sha256": {
+    "GSE246613_immune_qualification_subset(2).h5ad": "f7c7184eb768d251d8b5bdfe72847858894676e464a919b08a0a795d2d38d58e",
+    "GSE246613_nonimmune_qualification_subset(2).h5ad": "2d449d42060effe9c4ec478db7b9bff60ad94a048b696f55d7d6af613bfaa2f2",
+    "GSE246613_nonimmune_RAW_selected_counts(1).npz": "2e8e019621ee4a54c24b81359626c13ffdc7b8ff94b605f8c667ca62557c52ff",
+    "GSE246613_nonimmune_RAW_genes.csv": "e5055557fdbfbfc006bfadc8e33931fbf45e878fa1621f9a47b41544184d428a",
+    "GSE246613_nonimmune_RAW_cell_ids.csv.gz": "7eb3fc855453bcd355c7fe9ae3211280d2c059e2537cdd7938f41b3800dc151c",
+    "TNBC_ImmuneStromal_LockedRegistry_v1.0.xlsx": "022b69b94632e182d0d9d162d76e70a685b58426964cd9786a70870a42a32be2"
+  },
+  "genes": {
+    "Bassez_CD8_Expansion5": [
+      "PRF1",
+      "GZMB",
+      "CXCL13",
+      "HAVCR2",
+      "LAG3"
+    ],
+    "Zhang_CXCL9_MMP9_R3": [
+      "CXCL9",
+      "MMP9",
+      "PLA2G2D"
+    ],
+    "Croizer_ECMmyCAF2": [
+      "SDC1",
+      "LRRC15"
+    ]
+  },
+  "sources": [
+    "T",
+    "B",
+    "Myeloid",
+    "Fibroblast",
+    "Endothelial",
+    "Cancer"
+  ],
+  "immune": {
+    "size": [
+      342749,
+      174
+    ],
+    "baseline": 104660,
+    "baseline_ids": 34,
+    "max_raw": 7017,
+    "zero_panel": 1
+  },
+  "nonimmune": {
+    "size": [
+      171746,
+      174
+    ],
+    "baseline": 48157,
+    "baseline_ids": 35,
+    "max_raw": 3815,
+    "zero_panel": 404
+  },
+  "n_overlap": 34,
+  "paired_nonimmune_cells": 47765,
+  "retained_6_sources": 139772,
+  "track_pair": [
+    2,
+    3
+  ],
+  "array_sha256": {
+    "counts": "d3c5a97c55cdc75c7ae87a65f593e4388092f3192eca86e1214b8b7e32c951c8",
+    "source": "5b6cba6a5589ff1355b66526f7fc34a7f8e1c7f0cfe496ee83467a308ccb441e",
+    "track": "2300746c4d7429e765a9165025611a25323a03cbee7e08ce18895ec4a7a0fc3f",
+    "nonmalignant": "0f5bf02c95628fba71bffb968ef92f624b52ed363fb140c9fe33d35b686aca3a"
+  }
+}

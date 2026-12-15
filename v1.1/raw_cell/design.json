@@ -1,0 +1,147 @@
+{
+  "split_seed": 20261103,
+  "simulation_seed": 20261103,
+  "tracks_per_cohort": 17,
+  "n_samples_per_cohort": 40,
+  "n_cells": 1200,
+  "primary_reps": 100,
+  "mixture_reps": 25,
+  "source_reps": 50,
+  "stress_reps": 50,
+  "cell_number_reps": 20,
+  "abundance_center": 0.28,
+  "abundance_halfwidth": 0.22,
+  "state_center": 0.5,
+  "state_halfwidth": 0.45,
+  "quantiles": [
+    0.3,
+    0.7
+  ],
+  "dominance": 0.25,
+  "portability_gate": 0.8,
+  "grid": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "cells_grid": [
+    150,
+    300,
+    600,
+    1200
+  ],
+  "donors_grid": [
+    6,
+    8,
+    12,
+    16
+  ],
+  "error_grid": [
+    0,
+    0.02,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "depth_grid": [
+    1,
+    0.5,
+    0.25,
+    0.1
+  ],
+  "signature_targets": {
+    "Bassez_CD8_Expansion5": "T",
+    "Zhang_CXCL9_MMP9_R3": "Myeloid",
+    "Croizer_ECMmyCAF2": "Fibroblast"
+  },
+  "alternative_sources_as_recorded": [
+    "Myeloid",
+    "Fibroblast",
+    "B"
+  ],
+  "protocol": "MRQ-F3-2",
+  "date": "2026-12-15",
+  "status": "Retrospective reconstruction after exploratory work, fixed before the reported rerun. No prospective registration.",
+  "rng": "NumPy PCG64",
+  "tie_seed": 20261215,
+  "tie_rule": "For N cells in the target lineage within each subset, permute indices using SeedSequence([tie_seed, signature_index, *sorted_track_indices]), then stable-sort by ascending score. Use exactly ceil(0.30 N) distinct cells at each end. Reject overlaps, inadequate size, flat pools and non-finite scores. Preserve pools across replicates with the same sample set. For separate source challenges use the same ranking rule and the isolated stream [simulation_seed,5,signature_index,source_index].",
+  "normalization": "sum UMI first, then log2(1+1e6*UMI/sum total_counts). Standardize each gene (ddof=0) across cells in the lineage for ranking or across pseudobulks in the replicate and cohort separately for bulk and state. Constant genes contribute zero.",
+  "background": "Pooled cells in the other five sources. Retain malignant epithelial cells only for Cancer. Baseline only. Sample with replacement.",
+  "tracks": "34 common baseline cohort labels sorted lexically, split by seeded permutation. Both Patient03 tracks in the same half. Count tracks, not unique people.",
+  "n_target": "Binomial(n,a), clipped to [1,n-1]",
+  "n_high": "nearest even at half ties for h * n_target",
+  "amplitudes": {
+    "abundance": [
+      1,
+      0
+    ],
+    "state": [
+      0,
+      1
+    ],
+    "mixed": [
+      1,
+      1
+    ],
+    "continuum": "[w,1-w] for w in grid"
+  },
+  "distributions": "a and h independent uniform at their respective centers plus or minus halfwidth times amplitude. Zero amplitude fixes that probability.",
+  "model": "Intercept plus A=observed target fraction and S=observed target score. Partial R2 of A and S are ADI and SSI. Delta=SSI-ADI. Zero contribution for degenerate residual variance (tolerance 1e-12). Both signs must agree strictly and at least one magnitude must meet dominance.",
+  "source": "Independent challenge. Each source has n_cells draws per cohort. Per-gene shares of source log2(CPM+1), averaged over genes. In the second cohort replace the target by its lowest tail and specified alternative by its highest tail. Pair the four other sources. Pearson r >= portability_gate passes.",
+  "stress": "One stressor at a time. Draw unique tracks without replacement within each half, flip target vs background labels symmetrically, or thin disjoint raw-count categories by binomial draws before rescoring. Use the same rankings for unperturbed cells. Cell number is varied separately.",
+  "extra_splits": 10,
+  "extra_split_method": "Independent partitions, conditioned on keeping both Patient03 tracks together. Use all 10 sets, separate from the primary partition. No selection.",
+  "streams": {
+    "array_order": "zero-based indices in listed order. First element simulation_seed except split/tie seeds.",
+    "primary": [
+      1,
+      "signature",
+      "truth",
+      "cohort"
+    ],
+    "continuum": [
+      2,
+      "signature",
+      "weight_index",
+      "cohort"
+    ],
+    "source": [
+      4,
+      "signature",
+      "cohort",
+      "source"
+    ],
+    "conflicting": [
+      6,
+      "signature",
+      "source"
+    ],
+    "stress": [
+      8,
+      "cell/track/error/depth index",
+      "signature",
+      "level_index",
+      "truth",
+      "cohort"
+    ],
+    "tracks": [
+      10,
+      "level_index",
+      "cohort",
+      "repeat"
+    ],
+    "additional_splits": [
+      41,
+      "run"
+    ],
+    "additional_draws": [
+      42,
+      "run",
+      "signature",
+      "truth",
+      "cohort"
+    ]
+  }
+}

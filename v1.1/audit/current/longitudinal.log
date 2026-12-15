@@ -1,0 +1,16 @@
+Primary paired counts: {'CT': 79, 'CT/A': 71}
+Max paired score/delta error: 2.6645352591003757e-15
+Main results:
+                             diff   welch_p  welch_p_q     HC3_p   HC3_p_q
+Signature                                                                 
+TIS18                    0.381532  0.015597   0.095627  0.015058  0.095425
+Chemokine12              0.382710  0.027153   0.095627  0.026653  0.095425
+GeparSixto12             0.313887  0.045437   0.095627  0.044959  0.095425
+GeparNuevo_APM_IFN7      0.315502  0.054823   0.095627  0.054497  0.095425
+CYT2                     0.272354  0.068582   0.095627  0.068414  0.095425
+Blenman_ImmuneRich_pCR5  0.254475  0.071721   0.095627  0.071569  0.095425
+Hammerl_Inflamed10       0.244491  0.103392   0.118162  0.103573  0.118370
+Hammerl_Excluded8       -0.033795  0.799977   0.799977  0.800940  0.800940
+Workbook columns ['Rank', 'Route', 'n CT', 'n CT/A', 'Mean Δ CT', 'Mean Δ CT/A', 'Δ difference', 'Welch SE', 'CI low', 'CI high', 'Welch t', 'Welch P', 'BH q', 'HC3 beta', 'HC3 SE', 'HC3 P', 'HC3 q']
+Within-arm hits: {'CT': 6, 'CT/A': 8}
+All-401 sensitivity MRQ8 FDR hits: 0

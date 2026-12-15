@@ -1,0 +1,30 @@
+metric,computed,archived_reference,absolute_difference
+CSI all23 Pearson,0.9699275668354219,0.9699275668354218,1.1102230246251565e-16
+CSI all23 Spearman,0.9634387351778656,0.9634387351778656,0.0
+CSI all23 dominant agreement,23.0,23.0,0.0
+CSI Bassez_external19 Pearson,0.9310645469732267,0.9310645469732267,0.0
+CSI Bassez_external19 Spearman,0.9,0.9,0.0
+CSI Bassez_external19 dominant agreement,19.0,19.0,0.0
+Bassez_C1_TNBC vs GSE176078 median profile Pearson,0.9806910686567661,,
+Bassez_C1_TNBC vs GSE246613 median profile Pearson,0.978914391497178,,
+GSE176078 vs GSE246613 median profile Pearson,0.9818533492194254,,
+Delta transfer n,9.0,9.0,0.0
+Delta Pearson,0.8319624238307989,0.8319624238307989,0.0
+Delta Spearman,0.8833333333333333,0.8833333333333333,0.0
+Delta direction agreement,6.0,6.0,0.0
+Patient_Abundance PR mean,0.20830841738729747,,
+Patient_Abundance SD mean,0.04314927953953103,,
+Patient_Abundance exact P,0.03571428571428571,0.0357142857142857,1.3877787807814457e-17
+Patient_State PR mean,6.350414029141523,,
+Patient_State SD mean,6.024642091323132,,
+Patient_State exact P,0.875,0.875,0.0
+Bassez bulk BH hits,0.0,0.0,0.0
+Bassez bulk max q difference,1.1102230246251565e-16,0.0,1.1102230246251565e-16
+Bassez abundance BH hits,0.0,0.0,0.0
+Bassez abundance max q difference,2.7755575615628914e-17,0.0,2.7755575615628914e-17
+Bassez state BH hits,6.0,6.0,0.0
+Bassez state max q difference,5.551115123125783e-17,0.0,5.551115123125783e-17
+PC1 explained variance,0.399826586378761,0.3998265863787606,3.885780586188048e-16
+PC1 loading max error,1.1102230246251565e-16,0.0,1.1102230246251565e-16
+PC1 leave-one-signature-out min correlation,0.9925456172053418,,
+Fisher early-clearance selection,2.0361156940855921e-41,,

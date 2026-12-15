@@ -1,0 +1,44 @@
+dataset,metric,reference_column,n,max_abs_diff,pass_tolerance
+neotrip_primary_naive_generic,beta,Beta,23,2.7000623958883807e-13,True
+neotrip_primary_naive_generic,OR,OR,23,4.731770530952417e-13,True
+neotrip_primary_naive_generic,p,P,23,9.79692520164388e-08,True
+neotrip_primary_naive_generic,q23,BH_q23,23,1.0637499750498769e-07,True
+neotrip_primary_naive_interaction,OR,Interaction_OR,23,7.118750033896504e-13,True
+neotrip_primary_naive_interaction,p,Interaction_P,23,2.0682288137674476e-07,True
+neotrip_primary_naive_interaction,q23,Interaction_q_conventional23,23,5.946157839997745e-07,True
+neotrip_primary_adjusted_generic,beta,Beta,23,7.236988786019083e-13,True
+neotrip_primary_adjusted_generic,OR,OR,23,7.176481631177012e-13,True
+neotrip_primary_adjusted_generic,p,P,23,1.9976539128441217e-07,True
+neotrip_primary_adjusted_generic,q23,BH_q23,23,2.2973019997429844e-07,True
+neotrip_primary_adjusted_interaction,beta,Interaction_beta,23,9.285627822208653e-13,True
+neotrip_primary_adjusted_interaction,OR,Interaction_OR,23,1.1226575225009583e-12,True
+neotrip_primary_adjusted_interaction,p,P,23,1.8172784149728116e-07,True
+neotrip_primary_adjusted_interaction,q23,BH_q23,23,2.457533518351873e-07,True
+ispy2_primary_naive_generic,OR,Generic OR/SD,23,2.4657498265412414e-11,True
+ispy2_primary_naive_generic,p,Generic P,23,9.184425495689652e-07,True
+ispy2_primary_naive_generic,q23,Generic q,23,9.601899381150858e-07,True
+ispy2_primary_naive_generic_MRQ8,q8,Generic_BH8_q,8,9.184425495689652e-07,True
+ispy2_primary_naive_interaction,OR,Interaction OR/SD,23,2.0163071212664363e-10,True
+ispy2_primary_naive_interaction,p,Wald P,23,1.218319716417282e-06,True
+ispy2_primary_naive_interaction,q23,Wald q,23,1.6213534350661973e-06,True
+ispy2_primary_naive_interaction_MRQ8,q8,Interaction_BH8_q,8,8.604228440844963e-16,True
+ispy2_primary_adjusted_generic,beta,Generic_beta,23,3.1987279911216415e-06,True
+ispy2_primary_adjusted_generic,OR,Generic_OR,23,2.549863270306929e-06,True
+ispy2_primary_adjusted_generic,p,Generic_P,23,5.405707007577476e-06,True
+ispy2_primary_adjusted_generic,q23,Generic_BH23_q,23,7.313603598402274e-06,True
+ispy2_primary_adjusted_generic_MRQ8,q8,Generic_BH8_q,8,1.1261510667048835e-07,True
+ispy2_primary_adjusted_interaction,beta,Interaction_beta,23,8.851043610258458e-07,True
+ispy2_primary_adjusted_interaction,OR,Interaction_OR,23,1.5770430357164855e-06,True
+ispy2_primary_adjusted_interaction,p,Interaction_P,23,1.4625320109429296e-06,True
+ispy2_primary_adjusted_interaction,q23,Interaction_BH23_q,23,1.2026380687424343e-06,True
+ispy2_primary_adjusted_interaction_MRQ8,q8,Interaction_BH8_q,8,1.7763568394002505e-15,True
+ispy2_GPL20078_adjusted_generic,beta,Generic_beta,23,3.030298231843087e-06,True
+ispy2_GPL20078_adjusted_generic,OR,Generic_OR,23,2.1660797456801717e-06,True
+ispy2_GPL20078_adjusted_generic,p,Generic_P,23,3.6747853470187053e-06,True
+ispy2_GPL20078_adjusted_generic,q23,Generic_BH23_q,23,6.630472805246868e-07,True
+ispy2_GPL20078_adjusted_generic_MRQ8,q8,Generic_BH8_q,8,5.65330074309145e-07,True
+ispy2_GPL20078_adjusted_interaction,beta,Interaction_beta,23,9.85288624244518e-07,True
+ispy2_GPL20078_adjusted_interaction,OR,Interaction_OR,23,1.6496907291330132e-06,True
+ispy2_GPL20078_adjusted_interaction,p,Interaction_P,23,9.626050320732382e-07,True
+ispy2_GPL20078_adjusted_interaction,q23,Interaction_BH23_q,23,2.2417548706243906e-07,True
+ispy2_GPL20078_adjusted_interaction_MRQ8,q8,Interaction_BH8_q,8,3.1852032678081343e-09,True
