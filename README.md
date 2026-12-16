@@ -2,6 +2,8 @@
 
 Companion code and audit records for *Measurement route qualification resolves biological identity of transcriptomic biomarkers*, prepared for **Genomics, Proteomics & Bioinformatics** (GPB).
 
+**Archived release** · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25242898) · [GitHub release](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/releases/tag/v1.1)
+
 ## Which files to use
 
 Use the **[v1.1 directory](v1.1/)** for the current analyses or the public ZIP on the [v1.1 release page](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/releases/tag/v1.1). Both contain the same 143 files. The article's supplementary workbook is provided in Supplementary Data 6. Historical directories outside `v1.1/` are retained for v1.0 provenance. The v1.0 headline self-test does not represent MRQ-F3-2.
@@ -28,4 +30,8 @@ Each command checks the 142 files listed in [SHA256SUMS](v1.1/SHA256SUMS) withou
 
 ## Versions and citation
 
-Cite [v1.1](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/releases/tag/v1.1) using [CITATION.cff](CITATION.cff). The [v1.0 tag](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/tree/v1.0) and [v1.0 Zenodo record](https://doi.org/10.5281/zenodo.23939311) document the prior analysis. The [concept DOI](https://doi.org/10.5281/zenodo.23939310) represents the version series. Neither identifier specifies MRQ-F3-2. See [GitHub Releases](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/releases) for published releases.
+Huang J. *TNBC Measurement Route Qualification code and audit archive* [software]. Version v1.1. Zenodo, 2026. [https://doi.org/10.5281/zenodo.25242898](https://doi.org/10.5281/zenodo.25242898).
+
+The [v1.1 tag](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/tree/v1.1) and Zenodo archive refer to commit [16eb993](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/commit/16eb993f9a5e386d81aaeae081fd5aced61d40c4). The software version in [CITATION.cff](CITATION.cff) is 1.1.0. The 143 files in the archived `v1.1/` directory are byte-identical to the files in the GitHub release asset. The article's supplementary workbook is distributed in `Supplementary_Data_GPB_6.zip`.
+
+The [v1.0 tag](https://github.com/hjian2007-collab/tnbc-measurement-route-qualification/tree/v1.0) and [v1.0 Zenodo record](https://doi.org/10.5281/zenodo.23939311) document the prior analysis. The [concept DOI](https://doi.org/10.5281/zenodo.23939310) identifies the series. Cite the version-specific DOI above for MRQ-F3-2.
